@@ -1,0 +1,43 @@
+{
+  "name": "Anime AI Image & Video Generator: picture and clip requests by genre",
+  "note": "Every character is a fictional adult (25+). No school settings, school uniforms or childlike looks, and no real, identifiable people.",
+  "fixed": {
+    "character": "a mature adult woman (25+)"
+  },
+  "templates": {
+    "picture": "Anime key visual, {shot} of {character} as {genre}, {light}",
+    "clip": "Short anime clip, {shot} of {character} as {genre}, {motion}, {light}"
+  },
+  "slots": {
+    "shot": [
+      "medium shot",
+      "full-body shot",
+      "close-up portrait",
+      "wide shot"
+    ],
+    "genre": [
+      "an elf mage stuck in our world, in a candle-lit library with floating spell circles",
+      "a hacker with neon tattoos, in a rainy alley under holographic signs",
+      "a demon queen on a dark throne, crimson fire behind her",
+      "a starship captain on the bridge, a nebula through the window",
+      "a café owner at a sunny counter with steaming coffee",
+      "a pro volleyball player on a beach court at sunset"
+    ],
+    "motion": [
+      "hair and coat moving in the wind",
+      "slow turn toward the camera",
+      "petals drifting past",
+      "spell circle glowing and rotating",
+      "rain falling, neon reflections flickering"
+    ],
+    "light": [
+      "soft window light",
+      "golden hour light",
+      "moonlight",
+      "rim light from neon signs",
+      "warm candlelight",
+      "dramatic spotlight",
+      "neon pink rim light"
+    ]
+  }
+}
