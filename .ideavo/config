@@ -1,0 +1,14 @@
+{
+  "systemSetup": [],
+  "templateName": "custom",
+  "projectDependencies": [],
+  "codeChecks": [
+    "Allow sandbox preview hostnames e2b.app, agent37.app, on.boat.dev"
+  ],
+  "buildSteps": [],
+  "runStep": [],
+  "deploySteps": [],
+  "cleanupFiles": [],
+  "packageManager": "",
+  "envPaths": [{"name": "default", "path": ".env"}]
+}
